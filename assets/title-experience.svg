@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-label="02 EXPERIENCE: Practice, on the record.">
+  <defs>
+    <linearGradient id="te-line" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1160" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset=".55" stop-color="#2563EB"/><stop offset="1" stop-color="#1E3A8A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="te-sheen" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#93C5FD"/><stop offset=".5" stop-color="#F0F7FF"/><stop offset="1" stop-color="#93C5FD"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1500 0;1500 0" keyTimes="0;.4;1" dur="7s" begin="1.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="te-pulse"><stop offset="0" stop-color="#F0F7FF"/><stop offset=".5" stop-color="#38BDF8" stop-opacity=".75"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .f-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .f-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .f-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+
+    .te-in { animation: te-in 1s cubic-bezier(.16,1,.3,1) both; }
+    .te-d2 { animation-delay: .18s; } .te-d3 { animation-delay: .35s; }
+    .te-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: te-draw 1.6s cubic-bezier(.65,0,.35,1) .4s forwards; }
+    @keyframes te-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @keyframes te-draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .te-in { animation: none; } .te-draw { animation: none; stroke-dashoffset: 0; } }
+  </style>
+  <g class="te-in">
+    <text class="f-mono" x="40" y="32" font-size="12" letter-spacing="3" fill="#38BDF8"><tspan fill="#BAE6FD">02</tspan>   EXPERIENCE</text>
+  </g>
+  <g class="te-in te-d2">
+    <text class="f-serif" x="38" y="80" font-size="42" font-weight="300" letter-spacing="-1" fill="#F0F7FF">Practice, <tspan font-style="italic" fill="url(#te-sheen)">on the record.</tspan></text>
+  </g>
+  <g class="te-in te-d3">
+    <text class="f-mono" x="1160" y="32" text-anchor="end" font-size="10.5" letter-spacing="2.4" fill="#94A3B8">INTERNSHIPS &amp; METRICS</text>
+  </g>
+  <path class="te-draw" d="M40 102 H1160" stroke="url(#te-line)" stroke-width="1.3"/>
+  <circle cx="40" cy="102" r="7" fill="url(#te-pulse)" opacity="0">
+    <animate attributeName="cx" values="40;1160" dur="6s" begin="2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/>
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;.15;1" dur="6s" begin="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

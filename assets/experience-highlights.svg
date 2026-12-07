@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Experience and Problem Solving">
+  <defs>
+    <linearGradient id="ex-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102442" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#060B14"/>
+    </linearGradient>
+    <linearGradient id="ex-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#2563EB" stop-opacity=".15"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .f-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .f-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .f-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+</style>
+
+  <!-- Card 1: Blitzwork -->
+  <rect x="0" y="0" width="586" height="224" rx="16" fill="url(#ex-bg)" stroke="#38BDF8" stroke-opacity=".35"/>
+  <line x1="28" y1="46" x2="558" y2="46" stroke="url(#ex-line)" stroke-width="1.2"/>
+  <text class="f-mono" x="28" y="32" font-size="11" letter-spacing="2.2" fill="#93C5FD">JUN 2025 – JUL 2025  ·  INTERNSHIP</text>
+  <text class="f-serif" x="28" y="84" font-size="28" font-weight="300" fill="#F0F7FF">Blitzwork Information Tech</text>
+  <text class="f-mono" x="28" y="108" font-size="12" letter-spacing="1.6" fill="#38BDF8">DATA SCIENCE INTERN</text>
+  <text class="f-sans" x="28" y="140" font-size="13.5" fill="#94A3B8">Built an ML model predicting whether a user skips a song within the</text>
+  <text class="f-sans" x="28" y="160" font-size="13.5" fill="#94A3B8">first 10 seconds. Analyzed large music datasets using Python &amp; SQL,</text>
+  <text class="f-sans" x="28" y="180" font-size="13.5" fill="#94A3B8">and benchmarked model iterations to improve prediction performance.</text>
+  <text class="f-mono" x="28" y="206" font-size="10.5" letter-spacing="1.6" fill="#BAE6FD">PYTHON  ·  SQL  ·  MODEL EVALUATION</text>
+
+  <!-- Card 2: CODTECH -->
+  <rect x="614" y="0" width="586" height="224" rx="16" fill="url(#ex-bg)" stroke="#38BDF8" stroke-opacity=".35"/>
+  <line x1="642" y1="46" x2="1172" y2="46" stroke="url(#ex-line)" stroke-width="1.2"/>
+  <text class="f-mono" x="642" y="32" font-size="11" letter-spacing="2.2" fill="#93C5FD">FEB 2025 – MAY 2025  ·  INTERNSHIP</text>
+  <text class="f-serif" x="642" y="84" font-size="28" font-weight="300" fill="#F0F7FF">CODTECH IT Solutions</text>
+  <text class="f-mono" x="642" y="108" font-size="12" letter-spacing="1.6" fill="#38BDF8">DATA SCIENCE INTERN</text>
+  <text class="f-sans" x="642" y="140" font-size="13.5" fill="#94A3B8">Cleaned &amp; preprocessed datasets with Pandas and Scikit-learn, trained</text>
+  <text class="f-sans" x="642" y="160" font-size="13.5" fill="#94A3B8">TensorFlow &amp; PyTorch models, and integrated them into web apps via</text>
+  <text class="f-sans" x="642" y="180" font-size="13.5" fill="#94A3B8">REST APIs for live predictions while participating in team code reviews.</text>
+  <text class="f-mono" x="642" y="206" font-size="10.5" letter-spacing="1.6" fill="#BAE6FD">PANDAS  ·  TENSORFLOW  ·  PYTORCH  ·  REST APIS</text>
+
+  <!-- Bottom stats strip -->
+  <rect x="0" y="242" width="1200" height="78" rx="14" fill="#0B1526" stroke="#38BDF8" stroke-opacity=".28"/>
+  <g>
+    <text class="f-serif" x="150" y="280" text-anchor="middle" font-size="28" fill="#BAE6FD">7.87</text>
+    <text class="f-mono" x="150" y="302" text-anchor="middle" font-size="10" letter-spacing="2" fill="#94A3B8">B.TECH CGPA (2026)</text>
+    <line x1="300" y1="256" x2="300" y2="306" stroke="#38BDF8" stroke-opacity=".2"/>
+
+    <text class="f-serif" x="450" y="280" text-anchor="middle" font-size="28" fill="#BAE6FD">100+</text>
+    <text class="f-mono" x="450" y="302" text-anchor="middle" font-size="10" letter-spacing="2" fill="#94A3B8">LEETCODE PROBLEMS</text>
+    <line x1="600" y1="256" x2="600" y2="306" stroke="#38BDF8" stroke-opacity=".2"/>
+
+    <text class="f-serif" x="750" y="280" text-anchor="middle" font-size="28" fill="#BAE6FD">2</text>
+    <text class="f-mono" x="750" y="302" text-anchor="middle" font-size="10" letter-spacing="2" fill="#94A3B8">DATA SCIENCE INTERNSHIPS</text>
+    <line x1="900" y1="256" x2="900" y2="306" stroke="#38BDF8" stroke-opacity=".2"/>
+
+    <text class="f-serif" x="1050" y="280" text-anchor="middle" font-size="28" fill="#BAE6FD">6</text>
+    <text class="f-mono" x="1050" y="302" text-anchor="middle" font-size="10" letter-spacing="2" fill="#94A3B8">VERIFIED CERTIFICATIONS</text>
+  </g>
+</svg>
